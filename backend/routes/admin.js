@@ -4,7 +4,8 @@ import {
   getAllOrders,
   updateItemAvailability,
   createCategory,
-  createItem
+  createItem,
+  sendSpecialEmails // ✅ add this
 } from '../controllers/adminController.js';
 import { protect, authorize } from '../middleware/auth.js';
 
@@ -18,6 +19,6 @@ router.put('/orders/:id/status', updateOrderStatus);
 router.put('/items/:id/availability', updateItemAvailability);
 router.post('/categories', createCategory);
 router.post('/items', createItem);
-router.post('/send-special-emails', sendSpecialEmails);
+router.post('/send-special-emails', sendSpecialEmails); // ✅ now defined
 
 export default router;
