@@ -1,0 +1,39 @@
+{
+  "name": "restaurant-api",
+  "version": "1.0.0",
+  "description": "Production-ready restaurant ordering API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node --watch server.js",
+    "seed": "node scripts/seedDemo.js",
+    "reconcile": "node scripts/reconcileUsers.js",
+    "test": "NODE_ENV=test jest --testTimeout=10000 --forceExit",
+    "test:watch": "jest --watch",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^8.0.1",
+    "validator": "^13.11.0",
+    "express-rate-limit": "^7.1.5",
+    "cors": "^2.8.5",
+    "nodemailer": "^6.9.4",
+    "ioredis": "^5.3.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.1"
+  }
+}

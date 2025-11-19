@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+*.jks
+*.p8
+*.p12
+*.p1s
+dist/
+build/
+.DS_Store
+.expo/
+.expo-shared/
+npm-debug.*
+yarn-debug.*
